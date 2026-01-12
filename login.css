@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: aquamarine;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+header {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.logo {
+  width: 150px;
+  position: absolute;
+  left: 20px;
+}
+
+.caption {
+  color: #1F4E5F;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* NAVBAR */
+nav {
+  background-color: aquamarine;
+  height: 60px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav a {
+  color: #1F4E5F;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 8px 18px;
+  border: 2px solid #000;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background-color .3s, color .3s, transform .3s;
+}
+
+nav a:hover {
+  background-color: rgb(7, 107, 74);
+  color: white;
+  transform: scale(1.05);
+}
+
+
+
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.welcome{
+    color: #1F4E5F;
+    font-size: 24px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.mail{
+    padding: 10px;
+    font-size: 20px;
+   
+    margin-bottom: 20px;
+   
+}
+input{
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #1F4E5F;
+    border-radius: 5px;
+    margin-bottom: 20px;
+   
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #1F4E5F;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer {
+  padding: 40px 8%;
+  color: #1F4E5F;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer a {
+  color: #1F4E5F;
+ 
+  display: block;
+  margin-top: 8px;
+}
+
+/* LOGIN CARD */
+section {
+  min-height: 60vh;
+}
+
+.login-card {
+  background-color: #9AFBD6;
+  color: #064E3B;
+
+  padding: 30px 40px;
+ border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 20px;  
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-card label {
+  align-self: flex-start;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #1F4E5F;
+}
+
+.login-card input {
+  width: 100%;
+}
+
+.btn-login {
+  margin-top: 15px;
+  background-color: #1F4E5F;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color .3s;
+}
+
+.btn-login:hover {
+  background-color: rgb(7, 107, 74);
+}
